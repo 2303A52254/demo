@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+    padding: 40px;
+}
+
+button {
+    padding: 10px 20px;
+    background: royalblue;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+button:hover {
+    background: dodgerblue;
+}
+
+#output {
+    font-size: 20px;
+    margin-top: 30px;
+    padding: 10px;
+}
